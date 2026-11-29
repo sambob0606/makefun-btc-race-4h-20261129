@@ -21,7 +21,7 @@ import sys
 
 SYMBOL = "CBBTC"
 SLICE_UNITS = 100_000_000          # $100 in quote units (6 decimals)
-SELL_SLICE_UNITS = 105_000_000     # sell slices aim a little over $100
+SELL_SLICE_UNITS = 100_500_000     # sell slices aim a little over $100
 MAX_SLIPPAGE_BPS = 250
 
 BASE_TARGET = 970.0                # core exposure target, dollars at $1,000 equity
